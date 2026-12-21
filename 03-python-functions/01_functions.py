@@ -124,26 +124,26 @@ def greet():
 
 "**KWARGS"
 
-def student_profile(**kwargs):
-    print(kwargs)
+# def student_profile(**kwargs):
+#     print(kwargs)
 
-student_profile(
-    name = "Rohan",
-    age = 30,
-    course = "Python",
-    city = "Patna"
-)
+# student_profile(
+#     name = "Rohan",
+#     age = 30,
+#     course = "Python",
+#     city = "Patna"
+# )
 
-def student_profile(**kwargs):
-    for key, value in kwargs.items():
-        print(f"{key}: {value}")
+# def student_profile(**kwargs):
+#     for key, value in kwargs.items():
+#         print(f"{key}: {value}")
 
-student_profile(
-    name = "Rohan",
-    age = 30,
-    course = "Python",
-    city = "Patna"
-)
+# student_profile(
+#     name = "Rohan",
+#     age = 30,
+#     course = "Python",
+#     city = "Patna"
+# )
 
 # function studentProfile(details){
 #     Object.entries(details).forEach(([key, value]) =>{
@@ -160,8 +160,60 @@ student_profile(
 #     }
 # )
 
+# LAMBDA FUNCTIONS
 
-    
+# def square(number):
+#     return number * number
+
+# print(square(5))
+
+# lambda
+
+# squareLambda = lambda number: number * number
+# print(squareLambda(5))
+
+# lambda arguments: experssion
+
+# add = lambda a, b: a + b
+# print(add(10, 20))
+
+# Javascripts
+# const square = (number) => number * number
+# console.log(square(5))
+
+
+students = [
+    {"name": "Rohan", "marks": 85},
+    {"name": "Amit", "marks": 95},
+    {"name": "Priya", "marks": 78},
+]
+
+students.sort(key = lambda student: student["marks"])
+# print(students)
+
+
+# HIGER ORDER FUNCTIONS
+
+def greet():
+    print("Hello, from FDE Journey")
+
+def execute_function(function):
+    function()
+
+execute_function(greet)
+
+
+def add(a, b):
+    return a + b
+
+def subtract(a, b):
+    return a - b
+
+def opertaion(function, a, b):
+    return function(a, b)
+
+print(opertaion(add, 10, 20))
+print(opertaion(subtract, 30, 50))
 
 
 
