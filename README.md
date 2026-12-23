@@ -30,8 +30,8 @@ By following this repository, you will learn how to:
 | Episode | Topic | Status |
 |---|---|---|
 | 01 | What Is a Forward Deployed Engineer (FDE)? | Published |
-| 02 | Python for JavaScript Developers | In Progress |
-| 03 | Python Functions, Modules and Packages | Upcoming |
+| 02 | Python for JavaScript Developers | Published |
+| 03 | Python Functions, Modules and Packages | In Progress |
 | 04 | Object-Oriented Programming in Python | Upcoming |
 | 05 | Python Error Handling and File Operations | Upcoming |
 | 06 | Python Virtual Environments and Dependencies | Upcoming |
