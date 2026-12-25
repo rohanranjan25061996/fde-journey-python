@@ -1,0 +1,36 @@
+1. Add student
+2. Display student
+3. Search Student
+4. Delete Student
+5. Generate Student Report
+
+
+student-management-system/
+        - main.py
+
+        students/
+              - __init__.py
+              - student.py
+              - operations.py
+        utlis/
+            - __init__.py
+            - helpers.py
+
+
+AI Analytic system
+ai_application/
+    -  main.py
+    api/
+     - init.py
+     - routes.py
+    ai/
+     - llm.py
+     - embedding.py
+     database
+
+
+challenge1
+calcualtor -> addition, sub, divede, mul -> main.py
+
+challenge2
+employee
