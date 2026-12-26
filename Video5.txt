@@ -1,0 +1,126 @@
+1. What is virtual environment
+2. Why we need virtual env in python
+3. pip 
+4. How to install python packages
+5. requirements.txt
+6. Create virtal env create, activate and deactivate
+
+
+Request -> HTTP Request
+Django -> Web develpement
+Flask -> Lightweight Web Application
+Numpy -> Numerical Calculation
+Pandas -> Data anakysis
+
+
+import requests
+
+response = request.get("https://api.github.com)
+print(response)
+
+pip -> Python package installer
+
+for package install
+for Window OS
+python -m pip install requests
+
+for Mac/Linux OS
+python3 -m pip install requests
+
+
+for verify after package install
+python3 -m pip show requests
+
+show all package list
+python3 -m pip list
+
+for unistall package
+python3 -m pip uninstall requests
+
+for upgrade package
+python3 -m pip install --upgrade requests
+
+v2.26
+Project A -> requests -> v2.28
+     - app.py
+Project B -> requests -> v2.32
+    - app.py
+
+Global Python
+     |
+     |
+Global Packages
+     |
+----------------
+|              |
+ProjectA.     ProjectB
+Dependecy    Dependecy    
+confilict    confilict
+
+
+
+               Python
+        --------------------
+        |                  |
+        ProjectA           ProjectB
+        .venv              .venv
+        |                  |
+        Requests.          Django
+        Flask              Numpy
+
+Virtal env
+1. Dependecy isolation
+2. Version management
+3. Project Reproductibility
+4. Easier Collaboration
+5. Cleaner Develpoment Env
+
+MAC/Linux
+python3 -m venv .venv
+
+Windows
+python -m venv .venv
+
+
+Mac/linux
+python-virtal-env-demo/
+     .venv/
+          bin/
+          lib/
+          pyvenv.cfg
+
+scripts
+
+
+Windows Powershell
+
+.venv\Scripts\Activate.ps1
+
+Windows CMD
+
+.venv\Scripts\Activate.bat
+
+Mac/linux
+
+source .venv/bin/activate
+
+
+for deactivate virtual env
+deactivate
+
+
+.gitignore file
+.venv/
+venv/
+__pyachae__/
+*.pyc
+
+Homework
+
+1. Create Virtual env
+2. Activate
+3. Install Requests packages
+4. Verify it
+5. Virtual env deactivate
+
+
