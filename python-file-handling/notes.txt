@@ -1,0 +1,5 @@
+Learn Python
+Build Real Projects
+Become an FDE
+
+Learning file handling

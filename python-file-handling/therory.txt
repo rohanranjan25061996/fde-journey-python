@@ -1,0 +1,107 @@
+1. Test files
+2. CSV file
+3. JSON file
+4. Log file
+5. Configuration files
+
+Why do we need files?
+
+username = "Amit"
+age = 30
+
+print(username)
+print(age)
+
+open()
+read()
+write()
+close()
+
+pathlib
+
+
+file = open('user.txt, 'w')
+file.write("Amit")
+file.close()
+
+File Modes
+1 -> Read 'r'
+
+file = open("notes.txt", 'r')
+content = file.read()
+print(content)
+file.close()
+
+2-> Write 'w'
+
+file = open('notes.txt', 'w')
+file.write("Learning Python file handling")
+file.close()
+
+3-> Append 'a'
+
+file = open('notes.txt', 'a')
+file.write("\nLearning Python File Handling")
+file.close()
+
+4-> Exclusive Creation 'x'
+file = open('new_notes.txt', 'x')
+file.write("My First Note)
+file.close()
+
+
+Reading File
+
+1. read() -> complete file content -> 'r'
+2. readline() -> read one line at time -> 'r'
+
+file = open('notes.txt', 'r')
+first_line = file.readline()
+print(first_line)
+file.close()
+
+3. readlines() -> it return all lines in list -> 'r'
+file = open('notes.txt', 'r')
+lines = file.readlines()
+print(lines)
+file.close()
+
+Writing file
+
+1. write() -> 'w'
+2. writelines()
+
+notes = [
+    'Learn Python\n',
+    'Build Real Projects\n',
+    'Become an FDE\n'
+]
+
+file = open('notes.txt', 'w')
+file.writelines(notes)
+file.close()
+
+with open('notes.txt', 'r') as file:
+content = file.read()
+print(content)
+
+
+file path
+
+1. Relative path -> current directory ke respect
+with open("notes.txt", 'r') as file:
+    print(file.read())
+
+2. Absolute path
+with open("/Users/rohanranjan/Desktop/fde-journey-python/python-file-handling/notes.txt", 'r') as file:
+    print(file.read())
+
+for Windows OS
+with open(r"C:\Users\Rohan\Document\notes.txt")
+
+
+Common Error
+
+1. FileNotFoundError
+2. FileExitError
+3. PermissionError -> try excpet
