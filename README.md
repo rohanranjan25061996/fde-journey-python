@@ -33,8 +33,8 @@ By following this repository, you will learn how to:
 | 02 | Python for JavaScript Developers | Published |
 | 03 | Python Functions, Modules and Packages | Published |
 | 04 | Object-Oriented Programming in Python | Upcoming |
-| 05 | Python Error Handling and File Operations | Upcoming |
-| 06 | Python Virtual Environments and Dependencies | In Progress |
+| 05 | Python Error Handling and File Operations | In Progress |
+| 06 | Python Virtual Environments and Dependencies | Published |
 | 07 | Python Projects and Practice | Upcoming |
 
 ### Phase 2: Backend Development
